@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة الطلبات | مكتب إيهاب مدحت للمحاماة</title>
+<meta name="theme-color" content="#0c1826">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="adm-bar">
+  <div class="wrap adm-bar__in">
+    <div class="adm-brand">
+      <span class="adm-brand__mark">IM</span>
+      <span>
+        <span class="adm-brand__name" data-en="Ihab Medhat Law Office">مكتب إيهاب مدحت للمحاماة</span>
+        <span class="adm-brand__sub" data-en="Office panel — booking requests">لوحة المكتب — طلبات الحجز</span>
+      </span>
+    </div>
+    <div class="adm-actions">
+      <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch to English">EN</button>
+      <button class="btn btn--sm" id="signout" type="button" hidden data-en="Sign out">خروج</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap adm-main">
+
+  <section id="auth-view" hidden>
+    <div class="adm-card">
+      <h1 data-en="Office sign-in">دخول المكتب</h1>
+      <p class="lead" data-en="Booking requests are private. Sign in with the office account.">طلبات الحجز خاصة بالمكتب. سجّل الدخول بحساب المكتب.</p>
+      <form id="login-form" novalidate>
+        <label class="adm-field">
+          <span data-en="Email">البريد الإلكتروني</span>
+          <input type="email" name="email" dir="ltr" autocomplete="username" required>
+        </label>
+        <label class="adm-field">
+          <span data-en="Password">كلمة المرور</span>
+          <input type="password" name="password" dir="ltr" autocomplete="current-password" required>
+        </label>
+        <p class="adm-msg" id="auth-msg"></p>
+        <button class="btn" type="submit" data-en="Sign in">دخول</button>
+      </form>
+      <p class="adm-note" data-en="Forgot the password? It is stored with the office account details.">نسيت كلمة المرور؟ محفوظة مع بيانات حساب المكتب.</p>
+    </div>
+  </section>
+
+  <section id="dash-view" hidden>
+    <div class="adm-tools">
+      <input type="search" id="q" dir="auto" data-en-ph="Search by request number, name or phone" placeholder="ابحث برقم الطلب أو الاسم أو الهاتف" aria-label="بحث" data-en-label="Search">
+      <select id="status-filter" aria-label="تصفية بالحالة" data-en-label="Filter by status">
+        <option value="" data-en="All statuses">كل الحالات</option>
+        <option value="new" data-en="New">جديد</option>
+        <option value="contacted" data-en="Contacted">تم التواصل</option>
+        <option value="scheduled" data-en="Appointment set">موعد محدد</option>
+        <option value="closed" data-en="Closed">مغلق</option>
+      </select>
+      <button class="btn btn--sm" id="refresh" type="button" data-en="Refresh">تحديث</button>
+    </div>
+    <p class="adm-msg" id="dash-msg"></p>
+    <p class="adm-count" id="count"></p>
+    <div id="list"></div>
+    <p class="adm-empty" id="empty" hidden data-en="No matching requests.">لا توجد طلبات مطابقة.</p>
+  </section>
+
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
