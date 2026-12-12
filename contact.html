@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحجز والتواصل | مكتب إيهاب مدحت للمحاماة</title>
+<meta name="description" content="احجز استشارة مع مكتب إيهاب مدحت للمحاماة أو أرسل استفسارًا عن ملفك. تأكيد الموعد خلال يوم عمل.">
+<meta name="theme-color" content="#0c1826">
+<meta property="og:title" content="Ihab Medhat Law Office — booking and contact">
+<meta property="og:description" content="احجز استشارة مع مكتب إيهاب مدحت للمحاماة أو أرسل استفسارًا عن ملفك. تأكيد الموعد خلال يوم عمل.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-title-en="Booking & Contact | Ihab Medhat Law Office">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">IM</span>
+      <span class="brand__text">
+        <span class="brand__name" data-en="Ihab Medhat Law Office">مكتب إيهاب مدحت للمحاماة</span>
+        <span class="brand__sub" data-en="Attorneys &amp; Legal Consultants">محامون ومستشارون قانونيون</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية" data-en-label="Main menu">
+      <a href="index.html" data-en="Home">الرئيسية</a>
+      <a href="about.html" data-en="The Office">المكتب</a>
+      <a href="practice.html" data-en="Practice Areas">مجالات العمل</a>
+      <a href="contact.html" aria-current="page" data-en="Contact &amp; Booking">الحجز والتواصل</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn" type="button" aria-label="التبديل إلى الإنجليزية">EN</button>
+      <a class="btn btn--ghost btn--sm" href="contact.html" data-en="Book a consultation">احجز استشارة</a>
+      <button class="burger" type="button" aria-label="القائمة" data-en-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow" data-en="Booking &amp; contact">الحجز والتواصل</span>
+    <h1 data-en="Book a consultation or reach the office">احجز استشارة أو تواصل مع المكتب</h1>
+    <p data-en="Send the type of matter and a preferred time. The office confirms the appointment by phone or WhatsApp, usually within one working day.">أرسل نوع الملف والفترة المناسبة، ويؤكد المكتب الموعد هاتفيًا أو على واتساب، عادة خلال يوم عمل.</p>
+    <div class="crumbs"><a href="index.html" data-en="Home">الرئيسية</a> / <span data-en="Contact">التواصل</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="panel reveal">
+      <h2 data-en="Appointment request">طلب حجز موعد</h2>
+      <p class="sub" data-en="Fill the form and send it; the office receives it directly.">املأ النموذج وأرسله، ويصل للمكتب مباشرة.</p>
+      <div class="form-msg" id="form-msg" role="alert"></div>
+      <form id="booking-form" novalidate>
+        <div class="row2">
+          <div class="field">
+            <label for="name" data-en="Full name">الاسم بالكامل</label>
+            <input class="input" id="name" name="name" type="text" autocomplete="name" data-en-ph="Your full name" placeholder="اكتب اسمك">
+          </div>
+          <div class="field">
+            <label for="phone" data-en="Phone / WhatsApp">الهاتف / واتساب</label>
+            <input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" data-en-ph="01xxxxxxxxx" placeholder="01xxxxxxxxx">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email" data-en="Email">البريد الإلكتروني <span class="hint" data-en="(optional)">(اختياري)</span></label>
+          <input class="input" id="email" name="email" type="email" autocomplete="email" dir="ltr" data-en-ph="name@example.com" placeholder="name@example.com">
+        </div>
+        <div class="field">
+          <label for="matter" data-en="Type of matter">نوع الملف</label>
+          <select id="matter" name="matter">
+            <option value="" data-en="Choose…">اختر…</option>
+            <option value="شركات وتجاري" data-en="Corporate &amp; commercial">شركات وتجاري</option>
+            <option value="تحكيم ومنازعات" data-en="Arbitration &amp; disputes">تحكيم ومنازعات</option>
+            <option value="تقاضي مدني أو تجاري" data-en="Civil or commercial litigation">تقاضي مدني أو تجاري</option>
+            <option value="قانون العمل" data-en="Employment">قانون العمل</option>
+            <option value="ملكية فكرية" data-en="Intellectual property">ملكية فكرية</option>
+            <option value="عقارات" data-en="Real estate">عقارات</option>
+            <option value="أخرى" data-en="Other">أخرى</option>
+          </select>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="date" data-en="Preferred date">التاريخ المفضل</label>
+            <input class="input" id="date" name="date" type="date">
+          </div>
+          <div class="field">
+            <label for="slot" data-en="Preferred time">الفترة المناسبة</label>
+            <select id="slot" name="slot">
+              <option value="صباحًا ١٠–١٢" data-en="Morning, 10–12">صباحًا ١٠–١٢</option>
+              <option value="بعد الظهر ١٢–٣" data-en="Afternoon, 12–3">بعد الظهر ١٢–٣</option>
+              <option value="آخر النهار ٣–٦" data-en="Late afternoon, 3–6">آخر النهار ٣–٦</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message" data-en="Brief description">نبذة عن الموضوع <span class="hint" data-en="(optional)">(اختياري)</span></label>
+          <textarea id="message" name="message" data-en-ph="Two or three lines about the matter — no confidential documents at this stage." placeholder="سطرين عن الموضوع، ومن غير مستندات سرية في هذه المرحلة."></textarea>
+        </div>
+        <label class="check">
+          <input type="checkbox" name="consent" value="yes">
+          <span data-en="I agree to be contacted by the office about this request.">أوافق على تواصل المكتب معي بخصوص هذا الطلب.</span>
+        </label>
+        <button class="btn" type="submit" style="width:100%" data-en="Send appointment request">أرسل طلب الحجز</button>
+        <p class="form-note" data-en="Sending opens WhatsApp with your request ready to send to the office, or you can send it by email instead. Nothing is stored on this website.">الإرسال يفتح واتساب وطلبك مكتوب وجاهز للإرسال للمكتب، أو أرسله بالبريد بدلًا من ذلك. ولا يُحفظ أي شيء على هذا الموقع.</p>
+      </form>
+
+      <div class="success" id="booking-success">
+        <h3 data-en="Your request is ready">طلبك جاهز</h3>
+        <p data-en="Press send on WhatsApp (or by email) so it reaches the office. The office replies to confirm the appointment.">اضغط إرسال في واتساب (أو بالبريد) ليصل للمكتب، ويأتيك الرد لتأكيد الموعد.</p>
+        <div class="summary" id="booking-summary"></div>
+        <div class="acts">
+          <a class="btn btn--sm" id="send-wa" href="#" target="_blank" rel="noopener" data-en="Send on WhatsApp">إرسال على واتساب</a>
+          <a class="btn btn--line btn--sm" id="send-mail" href="#" data-en="Send by email">إرسال بالبريد</a>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="info-card reveal">
+        <h3 data-en="Office details">بيانات المكتب</h3>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c0 8.3 6.7 15 15 15l1-4-5-2-2 2a13 13 0 0 1-5-5l2-2-2-5z"/></svg>
+          <div><div class="k" data-en="Phone">الهاتف</div><div class="v" dir="ltr">+20 100 000 0000<small data-en="Sun–Thu, 10:00–18:00">الأحد – الخميس، ١٠:٠٠ – ١٨:٠٠</small></div></div>
+        </div>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>
+          <div><div class="k" data-en="Email">البريد</div><div class="v" dir="ltr">info@ihabmedhat-law.example</div></div>
+        </div>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><div class="k" data-en="Address">العنوان</div><div class="v" data-en="Cairo, Egypt — full address to be confirmed">القاهرة، مصر — العنوان التفصيلي يُستكمل لاحقًا</div></div>
+        </div>
+        <div class="channels">
+          <a class="channel" href="https://wa.me/201000000000" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/><path d="M8.5 9.5c.4 2.6 2.4 4.6 5 5l1.2-1.3 2 .9-.4 1.6c-3.6.4-7.4-3.2-7.9-6.8l1.7-.4.9 2z"/></svg>
+            <span data-en="WhatsApp">واتساب</span>
+          </a>
+          <a class="channel" href="tel:+201000000000">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c0 8.3 6.7 15 15 15l1-4-5-2-2 2a13 13 0 0 1-5-5l2-2-2-5z"/></svg>
+            <span data-en="Call">اتصال</span>
+          </a>
+          <a class="channel" href="mailto:info@ihabmedhat-law.example">
+            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>
+            <span data-en="Email">بريد</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="file-card reveal">
+        <h4 data-en="Already a client?">عميل حالي؟</h4>
+        <p data-en="Send your file number and the lawyer handling the file replies with the latest position. No account or password needed.">أرسل رقم ملفك، ويرد المحامي المسؤول بآخر مستجدات الملف. بدون حساب أو كلمة مرور.</p>
+        <form id="file-form" style="display:flex;gap:10px;flex-wrap:wrap">
+          <input class="input" name="filecode" style="flex:1 1 150px" dir="ltr" data-en-ph="File no. e.g. 1042/2026" placeholder="رقم الملف، مثال 1042/2026">
+          <button class="btn btn--sm" type="submit" data-en="Request update">استفسر</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="First meeting">اللقاء الأول</span>
+      <h2 data-en="What to bring">ماذا تُحضّر معك</h2>
+      <p class="lead" data-en="The first meeting is shorter and more useful when these are ready. Nothing is required to book.">اللقاء الأول يكون أقصر وأنفع لو كانت هذه جاهزة. ولا شيء منها مطلوب للحجز.</p>
+    </div>
+    <div class="values reveal">
+      <div class="value"><span class="value__n">01</span><h3 data-en="Contracts and papers">العقود والأوراق</h3><p data-en="The contract or document the matter turns on, with any amendments.">العقد أو المستند محل النزاع، مع أي تعديلات عليه.</p></div>
+      <div class="value"><span class="value__n">02</span><h3 data-en="Correspondence">المراسلات</h3><p data-en="Emails, letters or messages exchanged with the other side.">الإيميلات أو الخطابات أو الرسائل المتبادلة مع الطرف الآخر.</p></div>
+      <div class="value"><span class="value__n">03</span><h3 data-en="Dates">التواريخ</h3><p data-en="Key dates: signing, deadlines, notices, and anything already filed.">التواريخ المهمة: التوقيع، المواعيد النهائية، الإنذارات، وأي شيء تم تقديمه بالفعل.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand__mark">IM</span>
+          <span class="brand__text">
+            <span class="brand__name" data-en="Ihab Medhat Law Office">مكتب إيهاب مدحت للمحاماة</span>
+            <span class="brand__sub" data-en="Attorneys &amp; Legal Consultants">محامون ومستشارون قانونيون</span>
+          </span>
+        </a>
+        <p class="about" data-en="A law office in Cairo working on corporate, commercial and arbitration matters, with a written plan for every file.">مكتب محاماة بالقاهرة يعمل في ملفات الشركات والتجاري والتحكيم، بخطة مكتوبة لكل ملف.</p>
+      </div>
+      <div>
+        <h4 data-en="Pages">الصفحات</h4>
+        <ul>
+          <li><a href="index.html" data-en="Home">الرئيسية</a></li>
+          <li><a href="about.html" data-en="The Office">المكتب</a></li>
+          <li><a href="practice.html" data-en="Practice Areas">مجالات العمل</a></li>
+          <li><a href="contact.html" data-en="Contact &amp; Booking">الحجز والتواصل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Practice">مجالات العمل</h4>
+        <ul>
+          <li><a href="practice.html#corporate" data-en="Corporate &amp; commercial">الشركات والتجاري</a></li>
+          <li><a href="practice.html#arbitration" data-en="Arbitration">التحكيم</a></li>
+          <li><a href="practice.html#litigation" data-en="Litigation">التقاضي</a></li>
+          <li><a href="practice.html#employment" data-en="Employment">قانون العمل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Contact">التواصل</h4>
+        <ul>
+          <li><a href="tel:+201000000000" dir="ltr">+20 100 000 0000</a></li>
+          <li><a href="mailto:info@ihabmedhat-law.example" dir="ltr">info@ihabmedhat-law.example</a></li>
+          <li data-en="Cairo, Egypt">القاهرة، مصر</li>
+          <li data-en="Sun–Thu, 10:00–18:00">الأحد – الخميس، ١٠:٠٠ – ١٨:٠٠</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© <span data-year>2026</span> <span data-en="Ihab Medhat Law Office. All rights reserved.">مكتب إيهاب مدحت للمحاماة. جميع الحقوق محفوظة.</span></span>
+      <span class="demo-note" data-en="Demo version for presentation — contact details are placeholders and not yet approved."><b>نسخة عرض</b> — بيانات الاتصال المعروضة مؤقتة ولم تُعتمد بعد.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
