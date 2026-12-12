@@ -4,65 +4,6 @@
 
   var OFFICE_WA = '201000000000';           // demo number (placeholder)
   var OFFICE_MAIL = 'info@ihabmedhat-law.example';
-
-  /* ---------- language ---------- */
-  var STORE_KEY = 'im-law-lang';
-
-  function applyLang(lang) {
-    var isEn = lang === 'en';
-    document.documentElement.lang = isEn ? 'en' : 'ar';
-    document.documentElement.dir = isEn ? 'ltr' : 'rtl';
-    document.querySelectorAll('[data-en]').forEach(function (el) {
-      if (el.dataset.ar === undefined) el.dataset.ar = el.innerHTML;
-      el.innerHTML = isEn ? el.dataset.en : el.dataset.ar;
-    });
-    document.querySelectorAll('[data-en-ph]').forEach(function (el) {
-      if (el.dataset.arPh === undefined) el.dataset.arPh = el.getAttribute('placeholder') || '';
-      el.setAttribute('placeholder', isEn ? el.dataset.enPh : el.dataset.arPh);
-    });
-    document.querySelectorAll('[data-en-label]').forEach(function (el) {
-      if (el.dataset.arLabel === undefined) el.dataset.arLabel = el.getAttribute('aria-label') || '';
-      el.setAttribute('aria-label', isEn ? el.dataset.enLabel : el.dataset.arLabel);
-    });
-    var titleEn = document.body.getAttribute('data-title-en');
-    if (titleEn) {
-      if (!document.body.dataset.titleAr) document.body.dataset.titleAr = document.title;
-      document.title = isEn ? titleEn : document.body.dataset.titleAr;
-    }
-    document.querySelectorAll('.lang-btn').forEach(function (b) {
-      b.textContent = isEn ? 'العربية' : 'EN';
-      b.setAttribute('aria-label', isEn ? 'Switch to Arabic' : 'التبديل إلى الإنجليزية');
-    });
-    try { localStorage.setItem(STORE_KEY, lang); } catch (e) {}
-  }
-
-  var saved = 'ar';
-  try { saved = localStorage.getItem(STORE_KEY) || 'ar'; } catch (e) {}
-  applyLang(saved);
-
-  document.querySelectorAll('.lang-btn').forEach(function (b) {
-    b.addEventListener('click', function () {
-      applyLang(document.documentElement.lang === 'en' ? 'ar' : 'en');
-    });
-  });
-
-  /* ---------- header ---------- */
-  var header = document.querySelector('.site-header');
-  var burger = document.querySelector('.burger');
-  var nav = document.querySelector('.nav');
-
-  function onScroll() {
-    if (!header) return;
-    header.classList.toggle('is-solid', window.scrollY > 40);
-  }
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
-
-(function () {
-  'use strict';
-
-  var OFFICE_WA = '201000000000';           // demo number (placeholder)
-  var OFFICE_MAIL = 'info@ihabmedhat-law.example';
   var SB_URL = 'https://ekbnxydtjsjcfepfpgow.supabase.co';
   var SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVrYm54eWR0anNqY2ZlcGZwZ293Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY1ODU1MjIsImV4cCI6MjExMjE2MTUyMn0.IfsAvWRBYaHqLuoGVpaJa62eHEz1lDFlq_07ckna5h0';
 
