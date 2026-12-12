@@ -44,10 +44,10 @@ html[lang="ar"] .adm-brand__sub{letter-spacing:.04em;text-transform:none;font-si
 .req__note{font-size:.9rem;background:var(--paper-2);padding:12px 14px;line-height:1.7;white-space:pre-wrap;margin-bottom:14px}
 .req__foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
 .req__status{display:flex;align-items:center;gap:8px}
-.req__status select{padding:9px 12px;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:.88rem;border-radius:var(--r)}
+.req__status select{padding:9px 12px;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:.88rem;border-radius:var(--r);min-width:9.5em}
 .req__wa{font-size:.85rem;border-bottom:1px solid rgba(178,138,78,.5);padding-bottom:1px}
 
-.badge{display:inline-block;padding:.3em .8em;font-size:.72rem;letter-spacing:.06em;border-radius:2px;border:1px solid;line-height:1.5}
+.badge{display:inline-block;padding:.3em .8em;font-size:.72rem;letter-spacing:.06em;border-radius:2px;border:1px solid;line-height:1.5;white-space:nowrap}
 .badge--new{color:#8a5a12;border-color:rgba(178,138,78,.55);background:rgba(178,138,78,.1)}
 .badge--contacted{color:#1d4f7a;border-color:rgba(29,79,122,.35);background:rgba(29,79,122,.08)}
 .badge--scheduled{color:#26654a;border-color:rgba(38,101,74,.35);background:rgba(38,101,74,.08)}
