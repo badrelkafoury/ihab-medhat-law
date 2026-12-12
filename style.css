@@ -403,4 +403,7 @@ html[lang="ar"] .info-row .k{letter-spacing:0;text-transform:none;font-size:.8re
   .cta .wrap{flex-direction:column;align-items:flex-start}
   .site-footer .top{grid-template-columns:1fr;gap:32px}
   .channels{grid-template-columns:1fr}
-         }
+}
+
+/* avoid duplicate name in the hero panel when the site is in English */
+html[lang="en"] .hero__panel .en-name{display:none}
